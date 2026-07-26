@@ -1,6 +1,6 @@
 # Hi 👋I am John Richard Okine
-### Systens & Network Administrator | IT Operations Manager/Emerging DevOps Engineer
-I am an incoming MSc candidate focusing on advanced computer network, cloud infrastructure, and Cybersecurity. I design, deploy and automate enterprise-grade virtual network environments to bridge the gap between academic systems theory and operational infrastructure Networking realities.
+### Systems & Network Administrator | IT Operations Manager/Emerging DevOps Engineer
+I am an IT Operations Manager and incoming MSc candidate focusing on advanced computer network, cloud infrastructure, and Cybersecurity. I design, deploy and automate enterprise-grade virtual network environments to bridge the gap between academic systems theory and operational infrastructure Networking realities.
 
 ## Core Infrastructure Stack
 - Virtualization/Hypervisors: Proxmox VE 9.X, Linux Containers (LXC), QEMU
