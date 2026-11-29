@@ -1,26 +1,32 @@
-# Hi 👋I am John Richard Okine
-### Systems & Network Administrator | IT Operations Manager/Emerging DevOps Engineer
-I am an IT Operations Manager and incoming MSc candidate focusing on advanced computer network, cloud infrastructure, and Cybersecurity. I design, deploy and automate enterprise-grade virtual network environments to bridge the gap between academic systems theory and operational infrastructure Networking realities.
+# Hi 👋 I am John Richard Okine
 
-## Core Infrastructure Stack
-- Virtualization/Hypervisors: Proxmox VE 9.X, Linux Containers (LXC), QEMU
-- Networking & Security: pfSense/OPNsense, Software-Defined Networking (SDN), Firewalls/ACLs
-- Automation & LaC: Ansible, Bash Scripting, Git
-- Methodology & Operations: Jira Service Management, Change Control Documentation, Agile
+### Systems & Network Administrator | IT Operations Manager | Incoming M.S. in Cybersecurity Candidate (Thesis Track)
+
+I am an IT Operations Manager with 7+ years of enterprise infrastructure experience and an incoming M.S. in Cybersecurity candidate (Fall 2027, Thesis Track) focusing on network security, cloud infrastructure, and defensive telemetry. My background spans from component-level hardware diagnostics and rack server repairs to Linux/Windows administration and Wazuh/pfSense security labs—allowing me to troubleshoot issues across the entire stack, from physical hardware up to network telemetry. I design, deploy, and automate enterprise-grade virtual network environments to bridge the gap between academic systems theory and operational infrastructure networking realities.
+
 ---
-## Active Laboratory Projects
-### [Enterprise Virtual Rack] (https://github.com)
-AA fully segmented, multi user corperate network lab hosted on a headless Proxmox bare-metal node. Features core DNS/DHCP topology, Virtual routing policies via pfsennse, and strict firewall controlls.
+## Core Infrastructure & Security Stack
 
-### Proposed MSc Research Thesis Focus (Coming Soon)
-**Project Working Title: Sentinelforge: Hybrid Resource -Constrained Security Ochestration and Localized Analytics.
-### Project Executive Summary
-This project focuses on the engineering and optimization of a unified, low-overhead security monitoring framework designed specifically for resource-constrained environments(SMEs). The objective is to break down traditional silos between host-based security logging and active network monitoring into a single, cohesive telemetry pipeline without exhausting hardware CPU OR RAM.
-### Core Architectural Components
-- Host Telemetry & Log Aggregation: Centralized system and daemon event telemetry utilizing unified Syslog routing and Wazuh host-based security agent architecture.
-- Network Traffic Inspection: Implementing real-time packet analysis and deep packet inspection via custom Snort signature rulesets.
-- Event-Driven Active Reconnaissance: Scripting automated, programmatic Nmap scanning routines triggered nativvely by network alert thresholds.
-- Localized Machine Learning Classification:  Engineering small -scale, highly optimized ML models to filter false positives and categorize alert logs directly at the edge, eliminating the need for heavy, resource-intensive cloud-based SIEM systems.
+* **Virtualization & Hypervisors:** Proxmox VE 9.x, VMware Workstation, Linux Containers (LXC), QEMU
+* **Networking & Firewalling:** pfSense / OPNsense, Software-Defined Networking (SDN), Inter-VLAN Routing, Split-Horizon DNS, Firewall ACLs
+* **Security & Telemetry:** Wazuh SIEM, Snort IDS, ClamAV, Nmap, Wireshark, Log & Anomaly Detection
+* **Automation & IaC:** Ansible, Python, Bash Scripting, PowerShell, Cron, Git
+* **Enterprise Systems & Databases:** Windows Server (Active Directory), Linux Administration, MS SQL Server, Jira Service Management, Change Control & Agile Operations
 
-### [Ansible Infrastructure Automation] (https://github.com) (Coming Soon)
-Infracstructure-as-Code playbooks utilized to automate software provisioning, container management, and centralized security patching across my virtual data cecnter.
+---
+
+## Active Laboratory & Research Projects
+
+* **SentinelForge: Hybrid Resource-Constrained Security Orchestration & Localized Analytics:** Proposed M.S. thesis research framework focused
+  on engineering a low-overhead defensive security monitoring pipeline for SMEs, integrating host telemetry via Wazuh, Snort IDS, and edge-optimized analytics.
+* **Enterprise Virtual Rack & Active Directory Security Lab:** A segmented, multi-user corporate network lab on Proxmox VE featuring pfSense, inter-VLAN routing, and Windows Server 2022.
+* **Enterprise Database Maintenance & Uptime Automation:** PowerShell automation and monitoring engine for financial transaction operations.
+* **Ansible Infrastructure Automation *(In Progress)*:** IaC playbooks for software provisioning and centralized patching.
+
+---
+
+## Connect With Me
+
+* **LinkedIn:** (https://www.linkedin.com/in/john-richard-okine-14b709141/)
+* **GitHub:** [://github.com](https://://github.com)
+* **Email:** richardokine76@gmail.com
