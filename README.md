@@ -28,5 +28,5 @@ I am an IT Operations Manager with 7+ years of enterprise infrastructure experie
 ## Connect With Me
 
 * **LinkedIn:** https://www.linkedin.com/in/john-richard-okine-14b709141/
-* **GitHub:** https://github.com/richardokine/richardokine/
+* **GitHub:** https://github.com/richardokine
 * **Email:** richardokine76@gmail.com
